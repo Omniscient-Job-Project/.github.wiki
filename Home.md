@@ -1,1 +1,1 @@
-Welcome to the .github wiki!
+전지적 구직자 시점 프로젝트 (전직자) 위키 입니다.
