@@ -8,7 +8,7 @@
   <li><a href="https://github.com/Omniscient-Job-Project/.github/wiki">Day1</a></li>
 </ul>
 
-<h2>🚀 Project Design</h2>
+<h2>🚀 디자인</h2>
 <ul>
 <li><a href="https://github.com/Omniscient-Job-Project/.github/wiki/Architecture">Architecture | 프로젝트 아키텍처</a></li>
 <li><a href="https://github.com/Omniscient-Job-Project/.github/wiki/Domain-Driven-Design">DDD | 도메인 주도 설계</a></li>
@@ -25,9 +25,10 @@
 <li><a href="https://github.com/Omniscient-Job-Project/.github/wiki/Wire-frame">Wireframe | 와이어프레임</a></li>
 </ul>
 
-<h2>🚀 Project Strategy</h2>
+<h2>🚀 프로젝트 전략</h2>
 <ul>
   <li><a href="https://github.com/Omniscient-Job-Project/.github/wiki/Api">Api</a></li>
+<li><a href="https://github.com/Omniscient-Job-Project/.github/wiki/swagger">Swagger</a></li>
   <li><a href="https://github.com/Omniscient-Job-Project/.github/wiki/Axios">Axios</a></li>
   <li><a href="https://github.com/Omniscient-Job-Project/.github/wiki/DDD(Domain-Driven-Design)">DDD</a></li>
   <li><a href="https://github.com/Omniscient-Job-Project/.github/wiki/Docker">Docker</a></li>
