@@ -1,6 +1,7 @@
 <h2>🚀 Home</h2>
 <ul>
   <li><a href="https://github.com/Omniscient-Job-Project/.github/wiki">Home</a></li>
+  <li><a href="https://github.com/Omniscient-Job-Project/.github/wiki/%EC%9D%BC%EC%A0%95%EA%B4%80%EB%A6%AC">일정관리</a></li>
 </ul>
 
 <h2>🚀 Project Design Progress</h2>
