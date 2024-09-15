@@ -14,8 +14,8 @@
 
 # 전직자 개발 과정
 
-👉 [프로젝트 미로](https://miro.com)
+👉 [프로젝트 미로](https://miro.com/app/board/uXjVKmravxw=/)
 
-👉 [프로젝트 피그마](https://www.figma.com/)
+👉 [프로젝트 피그마](https://www.figma.com/design/hhgvndaX9KAuyW00Wj512w/%EC%A0%84%EC%A7%81%EC%8B%9C?node-id=0-1&node-type=canvas&t=q9yNVqHqECeObogj-0)
 
 <br>
