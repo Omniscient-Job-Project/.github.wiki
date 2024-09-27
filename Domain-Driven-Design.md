@@ -1,3 +1,4 @@
 <h1>Domain Driven Design</h1>
 
-![image](https://github.com/user-attachments/assets/2c0a0edc-cb8a-4e0f-a3e6-863f158b7d62)
+![파이널프로젝트!!! - Frame 11](https://github.com/user-attachments/assets/c0f0654f-5849-405d-be67-6d59ac6845a3)
+
