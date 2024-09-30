@@ -89,12 +89,14 @@ OpenSSL은 인증서 파일의 `.pem`과 `.key` 파일을 만들어낼 수 있�
 
 ```bash
 openssl req -x509 -sha256 -nodes -newkey rsa:2048 -keyout private.key -out public.pem
+```
 
 ### 2. OpenSSL to PKCS12 변환
 톰캣은 OpenSSL로 만들어진 파일을 바로 설정하여 인증서를 등록할 수 없기 때문에, PKCS12 파일로 변환해야 합니다. .key 파일과 .pem 파일이 있는 디렉터리에서 다음 명령어를 실행하여 PKCS12 파일을 생성합니다.
 
 ```bash
 openssl pkcs12 -export -inkey private.key -in public.pem -name alias_name -out certificate.p12 -caname root
+```
 
 alias_name은 자신이 알아볼 수 있는 값으로 변경하세요.
 생성된 파일(certificate.p12)을 프로젝트의 resources 폴더에 위치시킵니다.
@@ -109,6 +111,7 @@ server:
     key-store: classpath:certificate.p12
     key-store-type: PKCS12
     key-store-password: pa55w0rd
+```
 
 ***
 
