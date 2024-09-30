@@ -14,6 +14,7 @@
 <li><a href="https://github.com/Omniscient-Job-Project/.github/wiki/Architecture">Architecture | 프로젝트 아키텍처</a></li>
 <li><a href="https://github.com/Omniscient-Job-Project/.github/wiki/Domain-Driven-Design">DDD | 도메인 주도 설계</a></li>
 <li><a href="https://github.com/Omniscient-Job-Project/.github/wiki/Entity-Relationship-Diagram">ERD | 엔터티 관계 다이어그램</a></li>
+<li><a href="https://github.com/Omniscient-Job-Project/.github/wiki/dns">DNS | 도메인 이름 시스템</a></li>
 <li><a href="https://github.com/Omniscient-Job-Project/.github/wiki/Flow-Chart">Flow Chart | 흐름도</a></li>
 <li><a href="https://github.com/Omniscient-Job-Project/.github/wiki/Information-Architecture">Information Architecture | 정보 아키텍처</a></li>
 <li><a href="https://github.com/Omniscient-Job-Project/.github/wiki/Menu-Tree">Menu Tree | 메뉴 구조도</a></li>
