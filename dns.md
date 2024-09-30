@@ -1,8 +1,8 @@
-# **DNS**
+# **DNS 설정 방법**
 
-***
+---
 
-가비아(Gabia)를 통한 DNS 설정을 하였습니다. 
+가비아(Gabia)를 통한 DNS 설정을 하였습니다.
 
 ### 1. **가비아 로그인**
    - [가비아 로그인 페이지](https://www.gabia.com)
@@ -36,7 +36,7 @@
 
    - **CNAME 레코드 (도메인 별칭 연결)**:
      - 한 도메인을 다른 도메인으로 연결할 때 사용합니다.
-     - 예시: `blog.omniscient.com`을 jobSeeker.com`에 연결
+     - 예시: `blog.omniscient.com`을 `jobSeeker.com`에 연결
      - 레코드 값:
        - 호스트 이름: `blog`
        - 타입: `CNAME`
@@ -73,32 +73,34 @@
 
 ---
 
-이와 같은 절차로 가비아에서 www.omniscient.shop 을 검색하여 구매하였습니다.
+이와 같은 절차로 가비아에서 `www.omniscient.shop`을 검색하여 구매하였습니다.
 
+---
 
-***
+# **SSL 인증서 설정 방법**
 
-# **SSL 인증서**
-***
+---
 
-### 1. 톰캣 OpenSSL 적용하기
+### 1. **톰캣 OpenSSL 적용하기**
 
-OpenSSL은 인증서 파일의 .pem과 .key 파일을 만들어낼 수 있는 툴입니다.
+OpenSSL은 인증서 파일의 `.pem`과 `.key` 파일을 만들어낼 수 있는 툴입니다.
 
-OpenSSL을 설치하셨으면 다음과 같은 명령어로 키셋을 만들어줍니다.
+- OpenSSL을 설치한 후 다음과 같은 명령어로 키셋을 만듭니다.
 
+```bash
 openssl req -x509 -sha256 -nodes -newkey rsa:2048 -keyout private.key -out public.pem
 
-OpenSSL to PKCS12
+### 2. OpenSSL to PKCS12 변환
+톰캣은 OpenSSL로 만들어진 파일을 바로 설정하여 인증서를 등록할 수 없기 때문에, PKCS12 파일로 변환해야 합니다. .key 파일과 .pem 파일이 있는 디렉터리에서 다음 명령어를 실행하여 PKCS12 파일을 생성합니다.
 
-톰캣에는 바로 OpenSSL로 만들어진 파일을 설정하여 인증서를 등록할 수 없습니다.
- 따라서 PKCS12 파일로 변경을 해서 설정해주셔야합니다. .key파일과 .pem파일이 있는 곳에서 다음 명령어를 실행해주시면 PKCS12 파일을 만드실 수 있습니다.
-
+```bash
 openssl pkcs12 -export -inkey private.key -in public.pem -name alias_name -out certificate.p12 -caname root
 
-alias_name은 따로 자신이 알아볼 수 있는 값으로 변경하시고, 만들어진 파일(certificate.p12)을 프로젝트 resources 폴더에 위치시켜주시면 됩니다.
+alias_name은 자신이 알아볼 수 있는 값으로 변경하세요.
+생성된 파일(certificate.p12)을 프로젝트의 resources 폴더에 위치시킵니다.
 
-설정 (application.yml)
+### 3. 설정 (application.yml)
+```yaml
 server:
   port: 8443
   ssl:
@@ -109,5 +111,5 @@ server:
     key-store-password: pa55w0rd
 
 ***
-openssl을 사용하여 자체 인증서를 발급받아 스프링부트에 적용시켜 배포를 하였지만,
-로컬에서만 https통신이 가능하였고, 제대로 된 배포는 되지 않아 추후 다른 ssl 인증서를 발급받아 적용할 예정입니다. 
+
+OpenSSL을 사용하여 자체 인증서를 발급받아 스프링부트에 적용하여 배포하였지만, 로컬에서만 HTTPS 통신이 가능하였고, 실제 배포 환경에서는 적용되지 않았습니다. 따라서 추후 다른 SSL 인증서를 발급받아 적용할 예정입니다.
