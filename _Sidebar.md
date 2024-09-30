@@ -24,6 +24,7 @@
 <li><a href="https://github.com/Omniscient-Job-Project/.github/wiki/UI-Design">UI Design | 화면정의서</a></li>
 <li><a href="https://github.com/Omniscient-Job-Project/.github/wiki/Usecase-Diagram">Usecase Diagram | 유스케이스 다이어그램</a></li>
 <li><a href="https://github.com/Omniscient-Job-Project/.github/wiki/Wire-frame">Wireframe | 와이어프레임</a></li>
+<li><a href="https://github.com/Omniscient-Job-Project/.github/wiki/figma">Figma| 피그마</a></li>
 </ul>
 
 <h2>🚀 프로젝트 전략</h2>
