@@ -1,15 +1,9 @@
 <h2>🚀 Home</h2>
 <ul>
   <li><a href="https://github.com/Omniscient-Job-Project/.github/wiki">Home</a></li>
-  <li><a href="https://github.com/Omniscient-Job-Project/.github/wiki/%EC%9D%BC%EC%A0%95%EA%B4%80%EB%A6%AC">일정관리</a></li>
 </ul>
 
 <h2>🚀 Project Design Progress</h2>
-<ul>
-  <li><a href="https://github.com/Omniscient-Job-Project/.github/wiki">Day1</a></li>
-</ul>
-
-<h2>🚀 디자인</h2>
 <ul>
 <li><a href="https://github.com/Omniscient-Job-Project/.github/wiki/Architecture">Architecture | 프로젝트 아키텍처</a></li>
 <li><a href="https://github.com/Omniscient-Job-Project/.github/wiki/Domain-Driven-Design">DDD | 도메인 주도 설계</a></li>
